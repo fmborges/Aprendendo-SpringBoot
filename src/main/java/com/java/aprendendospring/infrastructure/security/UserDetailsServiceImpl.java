@@ -1,8 +1,9 @@
 package com.java.aprendendospring.infrastructure.security;
 
 
-import com.Javax.usuario.infrastructure.entity.Usuario;
-import com.Javax.usuario.infrastructure.repository.UsuarioRepository;
+
+import com.java.aprendendospring.infrastructure.entity.Usuario;
+import com.java.aprendendospring.infrastructure.repository.UsuarioRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

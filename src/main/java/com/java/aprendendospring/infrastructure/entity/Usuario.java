@@ -26,7 +26,7 @@ public class Usuario implements UserDetails {
     private String nome;
     @Column(name = "email", length = 50)
     private String email;
-    @Column(name = "senha",length = 10)
+    @Column(name = "senha")
     private String senha;
     //cascade = Quando excluir um usuário ele vai excluir todos os dador restantes em cascata
     @OneToMany(cascade = CascadeType.ALL)
